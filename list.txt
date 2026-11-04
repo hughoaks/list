@@ -9,7 +9,8 @@ local=/facebook.com/
 local=/reddit.com/
 local=/instagram.com/
 
-
+local=/whitehouse.gov/
+local=/www.whitehouse.gov/
 
 local=/roblox.com/
 local=/rbxcdn.com/
